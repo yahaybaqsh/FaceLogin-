@@ -121,7 +121,8 @@ face-login/
 
 | تسجيل الدخول | التسجيل |
 |--------------|----------|
-| ![Login Screen](screens/login.png) | ![Signup Screen](screens/signup.png) |
+| ![Login Screen](<img width="666" height="686" alt="لقطة الشاشة 2025-09-13 121259" src="https://github.com/user-attachments/assets/ee47076f-68f8-46f7-8d17-7923f07ff6c9" />
+) | ![Signup Screen](screens/signup.png) |
 
 > ✅ نصيحة: استخدم أدوات مثل **Flutter Screenshot** أو **Android Studio Device Manager** لالتقاط لقطات عالية الجودة.
 
@@ -151,8 +152,6 @@ face-login/
 
 ⭐ **ضع نجمة** على المستودع إذا أعجبك — هذا يساعدني على الاستمرار في إنشاء محتوى مستقبلي!
 
-🐦 تابعني على Twitter: [@YourHandle](https://twitter.com/YourHandle)  
-📩 بريدك الإلكتروني: your.email@example.com
 
 ---
 
